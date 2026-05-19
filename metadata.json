@@ -1,0 +1,6 @@
+{
+  "name": "jawrab",
+  "description": "تطبيق جورب المتميز لمشاهدة الأفلام والمسلسلات والأنيمي والدراما مع ترجمة ذكية ومميزات تشغيل متقدمة.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
